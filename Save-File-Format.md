@@ -16,12 +16,12 @@ The changes to usual JSON include:
 | Type               |  Meaning                                   |
 |:------------------:|--------------------------------------------|
 | b                  | boolean, true or false
-| B                  | 8 bit byte, signed
-| s                  | 16 bit int
-| i                  | 32 bit int
-| l, u64             | 64 bit int
-| f                  | 32 bit float
-| d                  | 64 bit float
+| B                  | 8 bit int, byte
+| s                  | 16 bit int, short
+| i                  | 32 bit int, int
+| l, u64             | 64 bit int, long
+| f                  | 32 bit float, float
+| d                  | 64 bit float, double
 | S                  | String, UTF-8, including Smileys
 | v2, v3, v4         | Vectors with float coordinates
 | SMap               | Mapping from Strings to anything
