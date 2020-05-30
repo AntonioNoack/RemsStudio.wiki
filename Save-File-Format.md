@@ -13,13 +13,15 @@ The changes to usual JSON include:
 
 ## Property Types:
 
-b: boolean, true or false
-B: 8 bit, byte
-i: 32 bit, signed
-l: 64 bit, signed
-s: 16 bit, signed
-f: 32 bit float
-d: 64 bit double
-S: String, UTF-8 including Smileys
-SMap: object, a mapping from strings to values
+There are more property types than this, with different names.
+
+- b: boolean, true or false
+- B: 8 bit, byte
+- i: 32 bit, signed
+- l: 64 bit, signed
+- s: 16 bit, signed
+- f: 32 bit float
+- d: 64 bit double
+- S: String, UTF-8 including Smileys
+- SMap: object, a mapping from strings to values
 
