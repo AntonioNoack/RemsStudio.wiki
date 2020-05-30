@@ -61,7 +61,7 @@ When reading starts, onReadingStarted() is called, onReadingEnded() at the end.
 
 The method save(writer: BaseWriter) is for serialization. When serializing an object, the caller must be specified (or null), to hint the size of objects to avoid deeply nested objects.
 
-String getClassName() must return the unique class name. Your module needs to register in BaseReader, if it has custom object data types.
+String getClassName() must return the unique class name. Your module needs to register in BaseReader, if it has custom object data types. Custom data types should contain your prefix to avoid ambiguity.
 
 int getApproxSize() should be static for a class; having the same or lower score than the predecessor prevents deep nesting.
 
