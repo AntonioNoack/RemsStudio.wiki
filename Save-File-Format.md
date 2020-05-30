@@ -54,7 +54,7 @@ If there are important types to be known, and not included here, write me, and I
 ## Implementation
 
 The IO is implemented in me.anno.io in Saveable.kt, base.BaseReader.kt, text.TextReader.kt and text.TextWriter.kt .
-All objects, which want to be serialized, need to inherit from the class Saveable.kt.
+All objects, which want to be serialized, need to inherit from the interface ISaveable.kt, but I recomment to implement from the class Saveable.
 
 When a property is read, readTYPE(name, value) is called (read in past tense).
 When reading starts, onReadingStarted() is called, onReadingEnded() at the end.
@@ -64,9 +64,6 @@ The method save(writer: BaseWriter) is for serialization. When serializing an ob
 String getClassName() must return the unique class name. Your module needs to register in BaseReader, if it has custom object data types.
 
 int getApproxSize() should be static for a class; having the same or lower score than the predecessor prevents deep nesting.
-
-It's a class instead of an interface to allow for default behavior, and saving of the UUID.
-If there is a need to an interface, use ISaveable instead. Otherwise I'd highly recommend you to use the class.
 
 ## Future Perspectives
 
