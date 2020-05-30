@@ -13,15 +13,29 @@ The changes to usual JSON include:
 
 ## Property Types:
 
-There are more property types than this, with different names.
+| Type               |  Meaning                                   |
+|:------------------:|--------------------------------------------|
+| b                  | boolean, true or false
+| B                  | 8 bit byte, signed
+| s                  | 16 bit int
+| i                  | 32 bit int
+| l, u64             | 64 bit int
+| f                  | 32 bit float
+| d                  | 64 bit float
+| S                  | String, UTF-8, including Smileys
+| v2, v3, v4         | Vectors with float coordinates
+| SMap               | Mapping from Strings to anything
+| Keyframe           | A keyframe, contains a time (float) and a value (any)
+| Transform          | 3D folder, base class for all 3D objects
+| Text               | 3D Text element
+| Circle             | 3D Circle element
+| Polygon            | 3D Polygon element
+| Image              | 3D Image element
+| Video              | 3D Video element, may host and control an audio element
+| Audio              | 3D Audio element
 
-- b: boolean, true or false
-- B: 8 bit, byte
-- i: 32 bit, signed
-- l: 64 bit, signed
-- s: 16 bit, signed
-- f: 32 bit float
-- d: 64 bit double
-- S: String, UTF-8 including Smileys
-- SMap: object, a mapping from strings to values
+There probably are more types than this; the properties and the name will give you insights about their meaning :).
+If there are important types to be known, and not included here, write me, and I'll add them.
 
+
+This stuff is implemented in me.anno.io in Saveable.kt, base.BaseReader.kt, text.TextReader.kt and text.TextWriter.kt .
