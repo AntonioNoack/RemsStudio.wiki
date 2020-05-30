@@ -11,6 +11,20 @@ The changes to usual JSON include:
 
 - Properties may be pointers to objects; those objects can appear anywhere in the file
 
+## Example:
+
+```json
+[
+   {
+      "class":"SMap",
+      "l:uuid":1,
+      "S:notice":"#thisIsJSON",
+      "S:ffmpegPath":"ffmpeg\\bin\\ffmpeg.exe",
+      "S:style":"dark"
+   }
+]
+```
+
 ## Property Types:
 
 | Type               |  Meaning                                   |
