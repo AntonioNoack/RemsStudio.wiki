@@ -53,3 +53,8 @@ If there are important types to be known, and not included here, write me, and I
 
 
 This stuff is implemented in me.anno.io in Saveable.kt, base.BaseReader.kt, text.TextReader.kt and text.TextWriter.kt .
+
+## Future Perspectives
+
+If save files grow very large, I might implement an option to save with a binary format, which is 1:1 compatible with this JSON derivative. This would be used for baked stuff, too.
+At this point in time, there is no need for it.
