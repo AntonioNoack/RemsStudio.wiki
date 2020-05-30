@@ -51,8 +51,16 @@ The changes to usual JSON include:
 There probably are more types than this; the properties and the name will give you insights about their meaning :).
 If there are important types to be known, and not included here, write me, and I'll add them.
 
+## Implementation
 
-This stuff is implemented in me.anno.io in Saveable.kt, base.BaseReader.kt, text.TextReader.kt and text.TextWriter.kt .
+The IO is implemented in me.anno.io in Saveable.kt, base.BaseReader.kt, text.TextReader.kt and text.TextWriter.kt .
+All objects, which want to be serialized, need to inherit from the class Saveable.kt.
+
+When a property is read, readTYPE is called (read in past tense).
+When reading starts, onReadingStarted() is called, onReadingEnded() at the end.
+
+It's a class instead of an interface to allow for default behavior, and saving of the UUID.
+If there is a need to an interface, use ISaveable instead. Otherwise I'd highly recommend you to use the class.
 
 ## Future Perspectives
 
