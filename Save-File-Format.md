@@ -3,9 +3,9 @@ This derivative allows for pointers and typed arrays; plus more clarity about th
 
 The changes to usual JSON include:
 
-- Property names need to specify the type of data
-
 - All objects need to have the "class" property as their first property, if not already specified
+
+- Property names other than "class" need to specify the type of data, in the format type:name
 
 - Objects have an UUID attribute as pointer
 
