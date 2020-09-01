@@ -45,8 +45,13 @@ The changes to usual JSON include:
 | Circle             | 3D Circle element
 | Polygon            | 3D Polygon element
 | Image              | 3D Image element
-| Video              | 3D Video element, may host and control an audio element
 | Audio              | 3D Audio element
+| Video              | 3D Video element, inherits from Audio
+| Cubemap            | Cubemap element
+| Mesh               | Mesh element
+| MaskLayer          | Masked element with special shaders
+| GFXArray           | Array element, copying its children
+| Timer              | Timer element
 
 There probably are more types than this; the properties and the name will give you insights about their meaning :).
 If there are important types to be known, and not included here, write me, and I'll add them.
