@@ -29,15 +29,21 @@ The changes to usual JSON include:
 
 | Type               |  Meaning                                   |
 |:------------------:|--------------------------------------------|
-| b                  | boolean, true or false
-| B                  | 8 bit int, byte
-| s                  | 16 bit int, short
-| i                  | 32 bit int, int
-| l, u64             | 64 bit int, long
-| f                  | 32 bit float, float
-| d                  | 64 bit float, double
+| b, i1              | boolean, true or false
+| B, i8              | 8 bit int, byte
+| s, i16             | 16 bit int, short
+| i, i32             | 32 bit int, int
+| l, i64, u64        | 64 bit int, long
+| f, f32             | 32 bit float, float
+| d, f64             | 64 bit float, double
+| c                  | 16 bit UTF-16 char (Java style)
 | S                  | String, UTF-8, including Smileys
-| v2, v3, v4         | Vectors with float coordinates
+| R                  | File Reference, saved as UTF-8 string
+| v2, v3, v4         | Vectors with f32 coordinates
+| v2d, v3d, v4d      | Vectors with f64 coordinates
+| q4, q4d            | Quaternions with f32/f64 coordinates
+| m3x3, m4x3, m4x4   | Matrix formats, with m<xSize>x<ySize>, saved in column order
+| AABBf, AABBd       | Axis aligned bounding boxes with f32/f64 coordinates
 | SMap               | Mapping from Strings to anything
 | Keyframe           | A keyframe, contains a time (float) and a value (any)
 | Transform          | 3D folder, base class for all 3D objects
@@ -55,6 +61,7 @@ The changes to usual JSON include:
 
 There probably are more types than this; the properties and the name will give you insights about their meaning :).
 If there are important types to be known, and not included here, write me, and I'll add them.
+For most types, [] or [][] can be appended for 1d and 2d arrays respectively.
 
 ## Implementation
 
@@ -66,11 +73,10 @@ When reading starts, onReadingStarted() is called, onReadingEnded() at the end.
 
 The method save(writer: BaseWriter) is for serialization. When serializing an object, the caller must be specified (or null), to hint the size of objects to avoid deeply nested objects.
 
-String getClassName() must return the unique class name. Your module needs to register in BaseReader, if it has custom object data types. Custom data types should contain your prefix to avoid ambiguity.
+String getClassName() must return the unique class name. Your module needs to register custom classes in ISaveable.registerCustomClass(). Use prefixes if you are developing mods to avoid ambiguities.
 
 int getApproxSize() should be static for a class; having the same or lower score than the predecessor prevents deep nesting.
 
-## Future Perspectives
+## Binary Format
 
-If save files grow very large, I might implement an option to save with a binary format, which is 1:1 compatible with this JSON derivative. This would be used for baked stuff, too.
-At this point in time, there is no need for it.
+There also is a binary format, but currently, with small sized arrays, the binary format isn't really worth the worse debuggability. It is implemented in me.anno.io.binary.
