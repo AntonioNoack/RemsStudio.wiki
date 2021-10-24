@@ -11,6 +11,8 @@ The changes to usual JSON include:
 
 - Properties may be pointers to objects; those objects can appear anywhere in the file
 
+- Arrays of all types start with the size as the first element, so it can be allocated with the correct size from the start when deserializing.
+
 ## Example:
 
 ```json
