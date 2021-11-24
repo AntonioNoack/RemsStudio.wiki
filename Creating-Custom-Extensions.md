@@ -82,7 +82,7 @@ _There is no guarantee for onExit() to be called after the initialization functi
 
 The easiest way to test your extension, is to create a static main() function in a local file.
 1. call me.anno.extensions.ExtensionLoader.loadMainInfo() to register your mod as a local mod (no jar inside mods/plugins required).
-2. create a new me.anno.studio.rems.RemsEngine() instance (or use the me.anno.studio.rems.RemsStudio instance).
+2. create a new me.anno.studio.rems.RemsEngine() instance, or use the me.anno.studio.rems.RemsStudio instance.
 3. call run() on this instance.
 4. now start this main()-function, and the engine should start and load your extension.
 
