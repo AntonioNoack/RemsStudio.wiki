@@ -1,6 +1,6 @@
 Rem's Studio / Rem's Engine abstracts file accesses to simplify working with them.
 
-## Files / URLs
+## File References
 
 Files are abstracted as `me.anno.io.files.FileReference`. FileReferences can be read from within compressed files, just use it as if it was a folder.
 
