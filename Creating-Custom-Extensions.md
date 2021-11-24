@@ -66,7 +66,7 @@ _There is no guarantee for onExit() to be called after the initialization functi
 
 ## Mod Main Functions
 
-Mods follow the Forge (Minecraft) principles: there are the three functions
+Mods follow the Forge (Minecraft) principles:
 - onPreInit(), called once for every mod,
 - onInit(), called after all onPreInit() calls have finished,
 - onPostInit(), called after all onInit() calls have finished,
