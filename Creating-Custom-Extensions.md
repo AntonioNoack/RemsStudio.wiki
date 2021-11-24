@@ -74,6 +74,6 @@ _There is no guarantee for onExit() to be called after the initialization functi
 
 ## Using extensions
 
-To use your custom extension, or an extension from other people, put them into your mod or plugin folders.
+To use your custom extension, or an extension from other people, put them into your mod or plugin folders in "/user/<username>/.config/<GameName>" or "C:/Users/<username>/.config/<GameName>".
 
 **Warning: currently, there are no safety checks on extensions, so be sure to not download malware!**
