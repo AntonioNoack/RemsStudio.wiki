@@ -72,3 +72,8 @@ The idea of mods is that they not necessarily need to be reloadable, and are per
 
 _There is no guarantee for onExit() to be called after the initialization functions, because the computer may loose power, or the program just might be killed. Therefore, you should save user progress regularly._
 
+## Using extensions
+
+To use your custom extension, or an extension from other people, put them into your mod or plugin folders.
+
+**Warning: currently, there are no safety checks on extensions, so be sure to not download malware!**
