@@ -50,6 +50,8 @@ Supported file formats include:
 - md2, md5mesh
 - vox
 
+Draco compressed glTF is currently not supported, and might crash the engine! (because I need to update Assimp)
+
 ## Other
 
 There are other functions, e.g. for video frames, skeletons, animations, and more. If you need help with them, just ask me, whether something already exists :).
