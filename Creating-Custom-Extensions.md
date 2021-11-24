@@ -19,6 +19,8 @@ To use your custom extension, or an extension from other people, put them into y
 4. Create a file called "extension.info". This file will contain all metadata about your extension. In IntelliJ Idea, best place this file in your assets directory.
 5. Hook into one of the initialization functions to register listeners, classes and such.
 
+For plugins, your main class needs to inherit from me.anno.extensions.plugins.Plugin, for mods from me.anno.extensions.mods.Mod.
+
 ## Creating the extension.info
 
 The file needs to be formatted like YAML.
