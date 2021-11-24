@@ -5,6 +5,11 @@ Additionally, this is an easy way to build your games using Rem's Engine, and th
 
 When multiplayer is supported, mods will have to be installed on server and client side, while plugins are one-sided. (like in Minecraft, except there will be plugins for clients, which will no longer be called "mods")
 
+## Using extensions
+
+To use your custom extension, or an extension from other people, put them into your mod or plugin folders in "/user/&lt;username&gt;/.config/&lt;GameName&gt;" or "C:/Users/&lt;username&gt;/.config/&lt;GameName&gt;".
+
+**Warning: currently, there are no safety checks on extensions, so be sure to not download malware!**
 
 ## How to create an extension?
 
@@ -72,12 +77,6 @@ When a new instance of your class is created, no heavy function shall be execute
 The idea of mods is that they not necessarily need to be reloadable, and are persistent over the whole runtime of the program. Still, when onExit() is called, all resources should be freed, and in theory, the mod shall be reloadable.
 
 _There is no guarantee for onExit() to be called after the initialization functions, because the computer may loose power, or the program just might be killed. Therefore, you should save user progress regularly._
-
-## Using extensions
-
-To use your custom extension, or an extension from other people, put them into your mod or plugin folders in "/user/&lt;username&gt;/.config/&lt;GameName&gt;" or "C:/Users/&lt;username&gt;/.config/&lt;GameName&gt;".
-
-**Warning: currently, there are no safety checks on extensions, so be sure to not download malware!**
 
 ## Debugging/Testing your extensions
 
