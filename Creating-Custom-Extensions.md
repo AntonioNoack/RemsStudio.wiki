@@ -40,6 +40,7 @@ author: Antonio Noack
 dependencies: me.anno.anotherplugin, me.anno.firstmod
 // in the description, you can write whatever you'd like; this may be visible with commands in-game
 description: this is just a sample plugin
+version: 0.0.1 alpha
 
 // and lastly the most important property; your main class
 // use dots as folder/package separators
