@@ -10,7 +10,23 @@ Currently, you can only write to files, which are directly on the disk. Writing 
 
 ## Images, CPU side
 
-To load images, that you'll use more than once, use the function `me.anno.image.ImageCPUCache.getImage()`. It supports the following image formats: png, jpg, jpg2000, ico, dds, tga, webp, hdr and all from FFMPEG. When the source is a video or contains multiple images, a single frame will be selected and returned.
+To load images, that you'll use more than once, use the function `me.anno.image.ImageCPUCache.getImage()`.
+
+It supports the following image formats:
+- png
+- jpg
+- jpg2000
+- bmp
+- psd
+- ico
+- dds
+- tga
+- webp
+- hdr
+- gif
+- all/most from FFMPEG
+
+When the source is a video or contains multiple images, a single frame will be selected and returned.
 
 You can append .r/.g/.b/... to the file name to extract the respective channel from the image automatically.
 
@@ -25,6 +41,14 @@ To read text files or binary files, use `FileReference.readText()`, `FileReferen
 ## Meshes (Rem's Engine)
 
 To use meshes in Rem's Engine, use `me.anno.ecs.components.cache.MeshCache.get()`. The function will search the prefab or asset for its first valid mesh.
+
+Supported file formats include:
+- fbx
+- obj/mtl
+- gltf/glb
+- dae (collada)
+- md2, md5mesh
+- vox
 
 ## Other
 
