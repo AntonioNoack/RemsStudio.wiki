@@ -9,9 +9,10 @@ When multiplayer is supported, mods will have to be installed on server and clie
 ## How to create an extension?
 
 1. Create a new project in an IDE of your choice.
-2. Create a main Java or Kotlin class. This class will register classes and event listeners. It additionally may load libraries and configurations dynamically.
-3. Create a file called "extension.info". This file will contain all metadata about your extension. In IntelliJ Idea, best place this file in your assets directory.
-4. Hook into one of the initialization functions to register listeners, classes and such.
+2. Add the Rem's Studio / Rem's Engine executable .jar file to your list of libraries.
+3. Create a main Java or Kotlin class. This class will register classes and event listeners. It additionally may load libraries and configurations dynamically.
+4. Create a file called "extension.info". This file will contain all metadata about your extension. In IntelliJ Idea, best place this file in your assets directory.
+5. Hook into one of the initialization functions to register listeners, classes and such.
 
 ## Creating the extension.info:
 
@@ -77,3 +78,10 @@ _There is no guarantee for onExit() to be called after the initialization functi
 To use your custom extension, or an extension from other people, put them into your mod or plugin folders in "/user/&lt;username&gt;/.config/&lt;GameName&gt;" or "C:/Users/&lt;username&gt;/.config/&lt;GameName&gt;".
 
 **Warning: currently, there are no safety checks on extensions, so be sure to not download malware!**
+
+## Debugging/Testing your extensions
+
+The easiest way to test your extension, is to create a static main() function in a local file.
+- call me.anno.extensions.ExtensionLoader.loadMainInfo() to register your mod as a local mod (no jar inside mods/plugins required).
+- create a new me.anno.studio.rems.RemsStudio() instance.
+- call run() on this instance.
