@@ -11,7 +11,7 @@ To use your custom extension, or an extension from other people, put them into y
 
 **Warning: currently, there are no safety checks on extensions, so be sure to not download malware!**
 
-## How to create an extension?
+## Creating an extension
 
 1. Create a new project in an IDE of your choice.
 2. Add the Rem's Studio / Rem's Engine executable .jar file to your list of libraries.
