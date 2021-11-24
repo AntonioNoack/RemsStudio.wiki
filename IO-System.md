@@ -6,6 +6,8 @@ Files are abstracted as `me.anno.io.files.FileReference`. FileReferences can be 
 
 URLs currently aren't implemented as a reference.
 
+Currently, you can only write to files, which are directly on the disk. Writing into zip files is not currently supported.
+
 ## Images, CPU side
 
 To load images, that you'll use more than once, use the function `me.anno.image.ImageCPUCache.getImage()`. It supports the following image formats: png, jpg, jpg2000, ico, dds, tga, webp, hdr and all from FFMPEG. When the source is a video or contains multiple images, a single frame will be selected and returned.
