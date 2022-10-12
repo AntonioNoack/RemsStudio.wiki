@@ -1,6 +1,6 @@
 **Rem's Studio** and **Rem's Engine** can be extended using Java plugins and mods.
 
-Typical use-cases are optional features, which use a lot of disk space, e.g. my (soon to come) tsunami simulator including NetCDF support.
+Typical use-cases are optional features, which use a lot of disk space, e.g. my [Tsunami Simulation with NetCDF support](https://github.com/AntonioNoack/RemsTsunamis).
 Additionally, this is an easy way to build your games using Rem's Engine, and the intended way for libraries: just create a mod or plugin.
 
 When multiplayer is supported, mods will have to be installed on server and client side, while plugins are one-sided. (like in Minecraft, except there will be plugins for clients, which will no longer be called "mods")
